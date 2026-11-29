@@ -1,0 +1,6 @@
+{
+  "name": "SEN AGRICOLE",
+  "description": "Plateforme dynamique de vente directe de produits agricoles frais du Sénégal : catalogue, panier d'achat, espace client et console d'administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
